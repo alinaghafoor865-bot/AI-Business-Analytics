@@ -1,4 +1,4 @@
-# AI Business Analytics Assistant (Task 5 - Week 5)
+# AI Business Analytics Assistant 
 
 Upload a CSV or Excel file and get cleaning, an interactive dashboard, trend analysis,
 sales prediction, AI-style insights, plain-English Q&A and a PDF report.
